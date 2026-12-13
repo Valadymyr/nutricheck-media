@@ -1,0 +1,21 @@
+{
+"date": "2026-12-13",
+"pod": {
+"name": "Макаронні вироби Auchan Спагетті 1кг",
+"score": 86,
+"band": "Чудово",
+"manufacturer": false,
+"notes": [
+{"t": "+", "text": "Мало цукру: 3.7 г на 100 г"},
+{"t": "+", "text": "Мало солі"},
+{"t": "+", "text": "Багато білка"}
+],
+"image_url": "https://img2.zakaz.ua/742f7f1840e140019099d7c10c936d89/1752683488-s350x350.jpg"
+},
+"quiz": {
+"name": "Oh My Cheeses Goat's Milk Cheese with Honey 45% 100g",
+"score": 41,
+"band": "Так собі",
+"image_url": "https://img2.zakaz.ua/718d74a3f7ff4cef8ec6ec7347abd59d/1735107333-s350x350.jpg"
+}
+}
