@@ -1,0 +1,17 @@
+{
+ "date": "2026-12-14",
+ "published_at": "2026-12-14T10:16:01+02:00",
+ "account": "17841467840786207",
+ "cards": "photo",
+ "post": {
+  "published": true,
+  "file": "pod.jpg",
+  "barcode": "4823116841314",
+  "score": 85,
+  "media_id": "17987698577906167"
+ },
+ "stories": [
+  {"file": "quiz_q.jpg", "barcode": "4820143331122", "media_id": "18120313592336339"},
+  {"file": "quiz_a.jpg", "barcode": "4820143331122", "score": 69, "media_id": "18644147152060099"}
+ ]
+}
