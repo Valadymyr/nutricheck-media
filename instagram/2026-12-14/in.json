@@ -1,0 +1,20 @@
+{
+"date": "2026-12-14",
+"pod": {
+"name": "Філе куряче Наша Ряба з овочами та зеленню су-від 300г",
+"score": 85,
+"band": "Чудово",
+"manufacturer": false,
+"notes": [
+{"t": "+", "text": "Мало цукру: 0.5 г на 100 г"},
+{"t": "+", "text": "Багато білка"}
+],
+"image_url": "https://img3.zakaz.ua/eaa92d4abd9945eeb11f4328af7166bc/1779429831-s350x350.jpg"
+},
+"quiz": {
+"name": "Коржі вафельні Lekorna для торта 140г",
+"score": 69,
+"band": "Добре",
+"image_url": "https://img2.zakaz.ua/src.1641549304.ad72436478c_2022-01-10_Aliona/src.1641549304.SNCPSG10.obj.0.1.jpg.oe.jpg.pf.jpg.350nowm.jpg.350x.jpg"
+}
+}
