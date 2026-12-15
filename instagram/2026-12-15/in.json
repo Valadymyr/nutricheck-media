@@ -1,0 +1,20 @@
+{
+"date": "2026-12-15",
+"pod": {
+"name": "Iceberg Salad",
+"score": 85,
+"band": "Чудово",
+"manufacturer": false,
+"notes": [
+{"t": "+", "text": "Мало цукру: 2 г на 100 г"},
+{"t": "+", "text": "Мало солі"}
+],
+"image_url": "https://img3.zakaz.ua/2fd472d7194442608a150bc51aedac98/1759118522-s350x350.jpeg"
+},
+"quiz": {
+"name": "Морозиво Рудь Mochi пломбір-полуниця 50г",
+"score": 53,
+"band": "Добре",
+"image_url": "https://img2.zakaz.ua/97313b0c76e04b74862037342fbda804/1747062574-s350x350.jpg"
+}
+}
