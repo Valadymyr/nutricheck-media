@@ -1,0 +1,26 @@
+{
+ "date": "2026-12-16",
+ "pod": {
+  "name": "Соус Metro Chef для піци 2,5кг",
+  "score": 85,
+  "band": "Чудово",
+  "manufacturer": false,
+  "notes": [
+   {
+    "t": "+",
+    "text": "Мало цукру: 2.2 г на 100 г"
+   },
+   {
+    "t": "+",
+    "text": "Мало солі"
+   }
+  ],
+  "image_url": "https://img3.zakaz.ua/776e128b6da74de792b568735a848b0e/1756883207-s350x350.jpg"
+ },
+ "quiz": {
+  "name": "Йогурт Галичина Карпатський безлактозний 3% 280г",
+  "score": 84,
+  "band": "Чудово",
+  "image_url": "https://img2.zakaz.ua/c1cb4924049f49ec80aeba07f6394138/1758725895-s350x350.jpg"
+ }
+}
