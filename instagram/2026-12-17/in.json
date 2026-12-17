@@ -1,0 +1,21 @@
+{
+ "date": "2026-12-17",
+ "pod": {
+  "name": "Stick Vhs 100g Ukraine",
+  "score": 91,
+  "band": "Чудово",
+  "manufacturer": false,
+  "notes": [
+   {"t": "+", "text": "Мало цукру: 1.3 г на 100 г"},
+   {"t": "+", "text": "Мало солі"},
+   {"t": "+", "text": "Багато клітковини"}
+  ],
+  "image_url": "https://img3.zakaz.ua/baa9c695b8ad4807b6590191e26a17d5/1777034857-s350x350.jpg"
+ },
+ "quiz": {
+  "name": "Крекер Yarych Смажені ковбаски 80г",
+  "score": 14,
+  "band": "Погано",
+  "image_url": "https://img3.zakaz.ua/6b0484df499b459d8d0a1a3cd25c3630/1764660264-s350x350.jpg"
+ }
+}
