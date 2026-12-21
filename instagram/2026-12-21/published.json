@@ -1,0 +1,22 @@
+{
+ "date": "2026-12-21",
+ "published_at": "2026-12-21T10:16:03+02:00",
+ "photo": "photo",
+ "post": {
+  "file": "pod.jpg",
+  "media_id": "18599250802070169",
+  "barcode": "4820178810074"
+ },
+ "stories": [
+  {
+   "file": "quiz_q.jpg",
+   "media_id": "18082296041756667"
+  },
+  {
+   "file": "quiz_a.jpg",
+   "media_id": "17880177861638394"
+  }
+ ],
+ "quiz_barcode": "8720181157110",
+ "note": "quiz cards redrawn with cosmetic score scale"
+}
