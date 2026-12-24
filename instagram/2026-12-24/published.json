@@ -1,0 +1,11 @@
+{
+ "date": "2026-12-24",
+ "published_at": "2026-12-24T10:25:00+02:00",
+ "photo": "photo",
+ "post": {"file": "pod.jpg", "media_id": "18247510924320645", "barcode": "8412454005548"},
+ "stories": [
+  {"file": "quiz_q.jpg", "media_id": "18133634605846048"},
+  {"file": "quiz_a.jpg", "media_id": "18081963296779946"}
+ ],
+ "quiz_barcode": "4820247142778"
+}
